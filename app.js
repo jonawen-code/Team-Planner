@@ -800,7 +800,7 @@ function buildSettingsModal(){
         <section class="settings-pane" data-pane="about">
           <div class="settings-title" data-i18n="tab_about">版本更新</div>
           <div style="font-size:12px;color:var(--muted);line-height:1.7" data-i18n-html="about_text">
-            <b>v1.2</b>：支持简体中文 / 繁体中文 / English 三种界面语言切换。
+            <b>v2.0</b>：模块化架构，启动时自动定位当前月份。
           </div>
         </section>
       </div>
@@ -878,7 +878,7 @@ function applyBranding(){
   const titleEl = $('appMainTitle'), subtitleEl = $('appSubtitle'), imageEl = $('appLogoImage'), fallbackEl = $('appLogoFallback');
   if (titleEl) titleEl.textContent = appTitle || t('app_title_default');
   if (subtitleEl) { subtitleEl.textContent = appSubtitle || ''; subtitleEl.style.display = appSubtitle ? 'block' : 'none'; }
-  document.title = (appTitle || 'Team Planner') + ' v1.19 Build 01E';
+  document.title = (appTitle || 'Team Planner') + ' v' + APP_VERSION;
   if (!imageEl || !fallbackEl) return;
   if (appLogo) {
     imageEl.onload = () => { imageEl.style.display = 'block'; fallbackEl.style.display = 'none'; };

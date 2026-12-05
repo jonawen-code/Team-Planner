@@ -4,8 +4,8 @@
  * ============================================================ */
 
 /* ---------- 版本常量 ---------- */
-const APP_VERSION = '1.19';
-const APP_BUILD = '01E';
+const APP_VERSION = '2.0';
+const APP_BUILD = ''; // v2.0 has no separate build label
 const SCHEMA_VERSION = 'TeamPlannerProject/1.19';
 const PROJECT_CACHE_KEY = 'hr_planner_project_cache_v119';
 const RECOVERY_KEY = 'hr_planner_recovery_v119';
@@ -63,7 +63,7 @@ const I18N = {
     cfg_show_lunar:'显示农历（月度视图）', cfg_show_weekend:'显示周末灰色背景',
     cfg_show_holidays:'显示中国法定假日', cfg_show_adjusted:'显示调休工作日',
     cfg_add_team:'＋ 添加新职能团队',
-    about_text:'<b>v1.19 Build 01E</b>：支持简体中文 / 繁体中文 / English 三种界面语言切换。',
+    about_text:'<b>v2.0</b>：模块化架构，启动时自动定位当前月份；支持简体中文 / 繁体中文 / English。',
     recycle_title:'🗑️ 排期回收站', recycle_empty:'回收站为空', recycle_restore:'恢复',
     recovery_center:'恢复中心', recovery_ignore:'继续使用当前数据',
     recovery_new_found:'发现较新的恢复数据', recovery_new_desc:'检测到比当前项目更新的自动恢复点。',
@@ -147,7 +147,7 @@ const I18N = {
     cfg_show_lunar:'顯示農曆（月度檢視）', cfg_show_weekend:'顯示週末灰色背景',
     cfg_show_holidays:'顯示中國法定假日', cfg_show_adjusted:'顯示調休工作日',
     cfg_add_team:'＋ 新增職能團隊',
-    about_text:'<b>v1.19 Build 01E</b>：支援簡體中文 / 繁體中文 / English 三種介面語言切換。',
+    about_text:'<b>v2.0</b>：模組化架構，啟動時自動定位當前月份；支援簡體中文 / 繁體中文 / English。',
     recycle_title:'🗑️ 排程回收筒', recycle_empty:'回收筒為空', recycle_restore:'恢復',
     recovery_center:'復原中心', recovery_ignore:'繼續使用目前資料',
     recovery_new_found:'發現較新的復原資料', recovery_new_desc:'偵測到比目前專案更新的自動復原點。',
@@ -231,7 +231,7 @@ const I18N = {
     cfg_show_lunar:'Show lunar calendar', cfg_show_weekend:'Show weekend background',
     cfg_show_holidays:'Show Chinese holidays', cfg_show_adjusted:'Show adjusted workdays',
     cfg_add_team:'+ Add Team',
-    about_text:'<b>v1.19 Build 01E</b>: Supports Simplified Chinese / Traditional Chinese / English.',
+    about_text:'<b>v2.0</b>: Modular architecture, opens at the current month; supports Simplified Chinese / Traditional Chinese / English.',
     recycle_title:'🗑️ Recycle Bin', recycle_empty:'Recycle bin is empty', recycle_restore:'Restore',
     recovery_center:'Recovery Center', recovery_ignore:'Keep Current Data',
     recovery_new_found:'Newer recovery data found', recovery_new_desc:'A recovery point newer than the current project was detected.',
