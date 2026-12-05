@@ -219,7 +219,9 @@ let showAdjusted = currentProject.settings.showAdjusted;
 
 currentLang = currentProject.settings.language || 'zh-CN';
 
-let view = 'month', year = 2026, currentMonth = 8, editId = null;
+// Initialize the displayed calendar from the computer's local date.
+const startupDate = new Date();
+let view = 'month', year = startupDate.getFullYear(), currentMonth = startupDate.getMonth(), editId = null;
 let recycleBin = currentProject.recycleBin;
 let lastDeletedEvent = recycleBin.length ? recycleBin[recycleBin.length - 1] : null;
 
@@ -255,6 +257,10 @@ let hasMovedDuringDrag = false;
 function init() {
   document.documentElement.lang = currentLang;
   $('yearSelect').innerHTML = Array.from({ length: 11 }, (_, i) => `<option value="${2023 + i}">${2023 + i}</option>`).join('');
+  if (![...$('yearSelect').options].some(o => +o.value === year)) {
+    const opt = document.createElement('option'); opt.value = year; opt.textContent = year;
+    $('yearSelect').appendChild(opt);
+  }
   $('yearSelect').value = year;
   const topSel = $('langSelect'); if (topSel) topSel.value = currentLang;
   applyBranding();
